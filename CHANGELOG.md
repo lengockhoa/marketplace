@@ -11,6 +11,11 @@ and the marketplace adheres to [Semantic Versioning](https://semver.org/).
 - v1.5.0: unify `unic-vue` + `examples/duraone-portal` into a single repo-level package.
 - v1.6.0: split `unic-vue/SKILL.md` (~1700 lines) into `skills/unic-vue/SKILL.md` + `skills/unic-vue/reference/*.md`.
 
+## [1.8.0] — 2026-12-05
+
+### Added
+- `unic-sap`: IT-helpdesk mode — `reference/modules-overview.md` (all SAP modules, owners, triage table) and `reference/it-support.md` (triage questions, support T-codes, safe-handling rules, escalation ticket template).
+
 ## [1.7.2] — 2026-12-05
 
 ### Changed
