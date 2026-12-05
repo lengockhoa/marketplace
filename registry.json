@@ -3,7 +3,7 @@
     {
       "id": "lenk-marketplace",
       "name": "unic",
-      "description": "LeNK's unified plugin bundle: 9 skills + 5 slash commands. Installed as one umbrella 'unic' plugin via the lenk-marketplace registry.",
+      "description": "LeNK's unified plugin bundle: 10 skills + 5 slash commands. Installed as one umbrella 'unic' plugin via the lenk-marketplace registry.",
       "version": "1.4.3",
       "umbrella": true,
       "plugins": [
@@ -132,6 +132,15 @@
           "category": "Slash Commands",
           "version": "1.0.0",
           "path": "plugins/unic/commands/test.md"
+        },
+        {
+          "id": "unic-office",
+          "name": "unic-office",
+          "displayName": "unic-office",
+          "description": "Office improvement layer: Vietnamese documents (Word), Excel calculation/report models, slide decks and clean UI visuals — builds on basic docx/xlsx/pptx/pdf skills.",
+          "category": "Skills",
+          "version": "1.0.0",
+          "path": "plugins/unic/skills/unic-office/SKILL.md"
         }
       ]
     }
