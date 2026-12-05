@@ -1,0 +1,24 @@
+{
+  "name": "unic-image",
+  "version": "1.0.0",
+  "description": "Everyday image editing for office work: resize, crop, enhance, convert, compress, watermark — local, no extra installs.",
+  "author": {
+    "name": "LeNK"
+  },
+  "license": "MIT",
+  "keywords": [
+    "image",
+    "photo",
+    "resize",
+    "crop",
+    "compress",
+    "watermark",
+    "ảnh",
+    "unic"
+  ],
+  "homepage": "https://github.com/lengockhoa/marketplace/tree/main/plugins/unic/skills/unic-image",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lengockhoa/marketplace.git"
+  }
+}

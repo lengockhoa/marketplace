@@ -11,6 +11,11 @@ and the marketplace adheres to [Semantic Versioning](https://semver.org/).
 - v1.5.0: unify `unic-vue` + `examples/duraone-portal` into a single repo-level package.
 - v1.6.0: split `unic-vue/SKILL.md` (~1700 lines) into `skills/unic-vue/SKILL.md` + `skills/unic-vue/reference/*.md`.
 
+## [1.7.0] — 2026-12-05
+
+### Added
+- **`unic-image`** skill: everyday image editing for office work (resize, fit, crop, rotate, enhance, convert, compress to KB limit, watermark, padding, white background). Ships `scripts/imgtool.py` (Pillow only, never overwrites the input). Bundle now ships 13 skills + 5 slash commands.
+
 ## [1.6.0] — 2026-12-05
 
 ### Added
