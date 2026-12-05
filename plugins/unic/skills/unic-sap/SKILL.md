@@ -1,6 +1,6 @@
 ---
 name: unic-sap
-description: SAP S/4HANA advisor and in-house IT helpdesk assistant — covers all SAP modules (FI, CO, MM, SD, PP, QM, PM, PS, HCM, WM/EWM, BW/SAC, BTP, Ariba…), triage, authorization/error troubleshooting, escalation (company focus: Sales SD, Procurement MM, FI/CO). Use when the user asks about SAP (ECC, S/4HANA, Business One, SuccessFactors, Ariba, Fiori) — modules FI/CO/MM/SD/PP/HR/WM/PM/QM, transaction codes, master data, month-end/year-end close, reports and exports to Excel, error messages, authorizations, process choices, or "nên làm thế nào trong SAP". Gives accurate, version-aware, safe advice; never claims access to the user's system.
+description: SAP S/4HANA advisor and IT-helpdesk assistant covering all modules (FI, CO, MM, SD, PP, QM, PM, PS, HCM, WM, BW, BTP). Use for staff SAP questions, module triage, T-codes, authorization/error troubleshooting, process advice and escalation tickets. Company focus: SD, MM, FI/CO.
 triggers: ["sap", "s/4hana", "s4hana", "ecc", "fiori", "tcode", "t-code", "giao dịch sap", "fi/co", "mm", "sd", "business one", "abap", "bapi", "idoc", "pr/po", "migo", "me21n", "fb60", "f-02", "va01", "kết chuyển", "tài sản cố định sap"]
 ---
 

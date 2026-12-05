@@ -11,6 +11,11 @@ and the marketplace adheres to [Semantic Versioning](https://semver.org/).
 - v1.5.0: unify `unic-vue` + `examples/duraone-portal` into a single repo-level package.
 - v1.6.0: split `unic-vue/SKILL.md` (~1700 lines) into `skills/unic-vue/SKILL.md` + `skills/unic-vue/reference/*.md`.
 
+## [1.8.1] — 2026-12-05
+
+### Fixed
+- `unic-sap`: shortened SKILL.md description to satisfy the 500-char lint limit (v1.8.0 shipped with a lint failure).
+
 ## [1.8.0] — 2026-12-05
 
 ### Added
