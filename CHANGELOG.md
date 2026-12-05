@@ -11,6 +11,11 @@ and the marketplace adheres to [Semantic Versioning](https://semver.org/).
 - v1.5.0: unify `unic-vue` + `examples/duraone-portal` into a single repo-level package.
 - v1.6.0: split `unic-vue/SKILL.md` (~1700 lines) into `skills/unic-vue/SKILL.md` + `skills/unic-vue/reference/*.md`.
 
+## [1.7.2] — 2026-12-05
+
+### Changed
+- `unic-sap`: tailored to the company's landscape — S/4HANA default, focus on SD / MM / FI-CO; new `reference/s4hana-sd-mm-fico.md` (ECC→S/4 changes, troubleshooting patterns per module, integration points, questions to ask).
+
 ## [1.7.1] — 2026-12-05
 
 ### Added
