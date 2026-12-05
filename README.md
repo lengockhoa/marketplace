@@ -9,7 +9,7 @@ A curated marketplace of skills and slash commands for **Claude Desktop** (and C
 3. Paste: `https://github.com/lengockhoa/marketplace`
 4. Click **Install `unic`**
 
-That's it — Desktop will clone the repo, find `plugins/unic/`, and activate all 11 skills + 5 slash commands.
+That's it — Desktop will clone the repo, find `plugins/unic/`, and activate all 12 skills + 5 slash commands.
 
 > **Why a single `unic` plugin?** LeNK ships everything under one umbrella so a single Add installs the full LeNK stack — no per-skill installs, no marketplace browsing, no half-installed bundles.
 
@@ -31,6 +31,7 @@ That's it — Desktop will clone the repo, find `plugins/unic/`, and activate al
   - `unic-security-auditor` — OWASP Top 10, auth/authz, secrets, hardening.
   - `unic-office` — Office layer on top of basic docx/xlsx/pptx/pdf skills: Vietnamese documents, Excel models, slides, clean UI.
   - `unic-research` — Business research: sourced findings, consolidated statistics, option comparison, clear recommendation.
+  - `unic-sap` — SAP advisor: version-aware, safe guidance on modules, T-codes, errors, reporting and decisions.
 - **Slash commands** (under `commands/*.md`): `/document`, `/explain`, `/refactor`, `/review`, `/test`.
 - **Examples** (`examples/duraone-portal/`): DuraOne Portal-specific Vue composables for the `unic-vue` patterns.
 - **MCP server templates** (`mcp-servers/configs/`): GitHub + Memory templates for manual integration.

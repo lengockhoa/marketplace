@@ -1,0 +1,25 @@
+{
+  "name": "unic-sap",
+  "version": "1.0.0",
+  "description": "SAP advisor for office/business users: version-aware, safe guidance on modules, T-codes, errors, reporting and decisions.",
+  "author": {
+    "name": "LeNK"
+  },
+  "license": "MIT",
+  "keywords": [
+    "sap",
+    "s4hana",
+    "ecc",
+    "fiori",
+    "fi",
+    "co",
+    "mm",
+    "sd",
+    "unic"
+  ],
+  "homepage": "https://github.com/lengockhoa/marketplace/tree/main/plugins/unic/skills/unic-sap",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lengockhoa/marketplace.git"
+  }
+}

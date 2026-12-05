@@ -11,6 +11,11 @@ and the marketplace adheres to [Semantic Versioning](https://semver.org/).
 - v1.5.0: unify `unic-vue` + `examples/duraone-portal` into a single repo-level package.
 - v1.6.0: split `unic-vue/SKILL.md` (~1700 lines) into `skills/unic-vue/SKILL.md` + `skills/unic-vue/reference/*.md`.
 
+## [1.6.0] — 2026-12-05
+
+### Added
+- **`unic-sap`** skill: SAP advisor for office users — version-aware (ECC / S/4HANA / Business One), safety rules, answer templates for how-to / error / decision, quick reference of well-known T-codes and ECC→S/4 differences. Bundle now ships 12 skills + 5 slash commands.
+
 ## [1.5.1] — 2026-12-05
 
 ### Added
