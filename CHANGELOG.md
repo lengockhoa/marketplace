@@ -11,6 +11,11 @@ and the marketplace adheres to [Semantic Versioning](https://semver.org/).
 - v1.5.0: unify `unic-vue` + `examples/duraone-portal` into a single repo-level package.
 - v1.6.0: split `unic-vue/SKILL.md` (~1700 lines) into `skills/unic-vue/SKILL.md` + `skills/unic-vue/reference/*.md`.
 
+## [1.7.1] — 2026-12-05
+
+### Added
+- `unic-sap`: `reference/processes.md` (P2P, O2C, R2R, master-data flows) and `reference/resources.md` (official verification sources + reviewed external SAP skill/MCP ecosystem with licence and credential-risk notes); workflow steps for explaining T-codes/screenshots and recommending external tools.
+
 ## [1.7.0] — 2026-12-05
 
 ### Added
