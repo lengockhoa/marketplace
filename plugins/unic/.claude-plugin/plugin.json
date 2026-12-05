@@ -1,6 +1,6 @@
 {
   "name": "unic",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "unic — LeNK's unified plugin bundle: 11 skills (unic-vue, unic-sql, unic-api, unic-architect, unic-coder, unic-debugger, unic-orchestrator, unic-researcher, unic-security-auditor, unic-office, unic-research) + 5 slash commands (document, explain, refactor, review, test). Installs as a single umbrella plugin for Claude Desktop and Claude Code.",
   "author": {
     "name": "LeNK"

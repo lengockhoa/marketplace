@@ -31,6 +31,7 @@ Never invent facts, figures, names, legal numbers or signatures. Unknown data �
 ## Word (.docx) rules
 
 - Vietnamese admin documents (công văn, tờ trình, quyết định, biên bản): follow Nghị định 30/2020/NĐ-CP layout — see [reference/vn-documents.md](reference/vn-documents.md).
+- Công văn: generate with `python3 -I templates/make_congvan.py out.docx --subject … --to … --body "đoạn 1||đoạn 2"` (stdlib only, correct header/footer blocks; unfilled fields stay `[CẦN ĐIỀN]`), then edit/extend with the `docx` skill.
 - Font: Times New Roman 13–14pt for official documents; Calibri/Arial 11pt for internal reports. One font family per document.
 - Use real styles (Heading 1–3, List, Table) — never fake headings with bold + size. Auto TOC for >5 pages.
 - Margins (official): top 20mm, bottom 20mm, left 30mm, right 15mm. Line spacing 1.15–1.5, spacing after paragraph 6pt.

@@ -11,6 +11,11 @@ and the marketplace adheres to [Semantic Versioning](https://semver.org/).
 - v1.5.0: unify `unic-vue` + `examples/duraone-portal` into a single repo-level package.
 - v1.6.0: split `unic-vue/SKILL.md` (~1700 lines) into `skills/unic-vue/SKILL.md` + `skills/unic-vue/reference/*.md`.
 
+## [1.5.1] — 2026-12-05
+
+### Added
+- `unic-office/templates/make_congvan.py`: stdlib-only generator for a Vietnamese official letter (công văn) `.docx` per NĐ 30/2020 header/footer layout; unfilled fields stay `[CẦN ĐIỀN]`. Referenced from `unic-office` SKILL.md.
+
 ## [1.5.0] — 2026-12-05
 
 ### Added
