@@ -1,0 +1,25 @@
+{
+  "name": "unic-office",
+  "version": "1.0.0",
+  "description": "Office improvement layer: Vietnamese documents (Word), Excel calculation/report models, slide decks and clean UI visuals — builds on basic docx/xlsx/pptx/pdf skills.",
+  "author": {
+    "name": "LeNK"
+  },
+  "license": "MIT",
+  "keywords": [
+    "office",
+    "word",
+    "excel",
+    "slides",
+    "docx",
+    "xlsx",
+    "pptx",
+    "văn phòng",
+    "unic"
+  ],
+  "homepage": "https://github.com/lengockhoa/marketplace/tree/main/plugins/unic/skills/unic-office",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lengockhoa/marketplace.git"
+  }
+}

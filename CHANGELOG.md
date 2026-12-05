@@ -11,6 +11,13 @@ and the marketplace adheres to [Semantic Versioning](https://semver.org/).
 - v1.5.0: unify `unic-vue` + `examples/duraone-portal` into a single repo-level package.
 - v1.6.0: split `unic-vue/SKILL.md` (~1700 lines) into `skills/unic-vue/SKILL.md` + `skills/unic-vue/reference/*.md`.
 
+## [1.5.0] — 2026-12-05
+
+### Added
+- **`unic-office`** skill: office improvement layer on top of the basic docx/xlsx/pptx/pdf skills — Vietnamese administrative documents (NĐ 30/2020 layout), Excel calculation/report model rules, slide design rules, clean UI visuals, output checklists.
+- **`unic-research`** skill: business/office research workflow — sourced findings, consolidated statistics, weighted option comparison, clear recommendation with confidence level.
+- Bundle now ships 11 skills + 5 slash commands.
+
 ## [1.4.3] — 2026-09-05
 
 ### Fixed (real Claude Desktop install fix — matches Anthropic's official plugin layout)

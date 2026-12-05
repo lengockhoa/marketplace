@@ -1,0 +1,23 @@
+{
+  "name": "unic-research",
+  "version": "1.0.0",
+  "description": "Business/office research: collect sourced findings, consolidate statistics, compare options and give a clear recommendation.",
+  "author": {
+    "name": "LeNK"
+  },
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "nghiên cứu",
+    "thống kê",
+    "tư vấn",
+    "compare",
+    "recommendation",
+    "unic"
+  ],
+  "homepage": "https://github.com/lengockhoa/marketplace/tree/main/plugins/unic/skills/unic-research",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lengockhoa/marketplace.git"
+  }
+}
